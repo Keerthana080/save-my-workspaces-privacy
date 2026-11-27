@@ -52,4 +52,4 @@ We may update this Privacy Policy when the extension's functionality or data pra
 ## 11. Contact
 For privacy questions, support or data-related requests, contact:
 
-**Email: bandikeerthana\@gmail.com**
+**Email: bandikeerthana@gmail.com**
